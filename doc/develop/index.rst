@@ -49,6 +49,7 @@ Implementation
    lmb
    logging
    makefiles
+   mbedtls
    menus
    pmbus
    printf

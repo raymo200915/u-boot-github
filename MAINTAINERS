@@ -1207,7 +1207,9 @@ F:	drivers/i2c/i2c-versatile.c
 MBEDTLS
 M:	Raymond Mao <raymondmaoca@gmail.com>
 S:	Maintained
+F:	doc/develop/mbedtls.rst
 F:	lib/mbedtls/
+F:	test/lib/test_mbedtls.c
 
 MEMBUF
 S:	Orphan
